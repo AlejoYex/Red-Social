@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PaletteConnect</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<header>
+  <div class="logo">PC</div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Profile</a>
+    <a href="#">Messages</a>
+    <a href="#">Settings</a>
+  </div>
+  <div class="profile-pic-small"></div>
+</header>
+
+<div class="container">
+
+  <!-- Sidebar izquierda -->
+  <aside class="sidebar">
+    <div class="profile-header">
+      <div class="profile-pic-big"></div>
+      <div class="username">Alex Designer</div>
+      <div class="bio">Creating with color.</div>
+    </div>
+
+    <div class="menu">
+      <a href="#" class="menu-item active"><i class="fas fa-home"></i> Dashboard</a>
+      <a href="#" class="menu-item"><i class="fas fa-user-friends"></i> Friends</a>
+      <a href="#" class="menu-item"><i class="fas fa-images"></i> Photos</a>
+      <a href="#" class="menu-item"><i class="fas fa-users"></i> Groups</a>
+    </div>
+
+    <button class="create-btn">Create Post</button>
+  </aside>
+
+  <!-- Feed principal -->
+  <main class="feed">
+
+    <div class="create-post-card">
+      <textarea class="post-input" placeholder="What's on your mind?"></textarea>
+    </div>
+
+    <!-- Post de ejemplo 1 -->
+    <div class="post-card">
+      <div class="post-header">
+        <div class="post-avatar-small"></div>
+        <div>
+          <div class="post-username">Alex Designer</div>
+        </div>
+      </div>
+      <div class="post-content">
+        <div class="post-text">
+          Just exploring the new color palette! <span style="color:var(--primary)">#DesignLife</span>
+        </div>
+        <div class="post-palette" style="background: linear-gradient(90deg, #ff9a8b, #ffddaa, #fff5ba);"></div>
+      </div>
+      <div class="post-actions">
+        <button><i class="far fa-heart"></i> Like</button>
+        <button><i class="far fa-comment"></i> Comment</button>
+        <button><i class="fas fa-share"></i> Share</button>
+      </div>
+    </div>
+
+    <!-- Post de ejemplo 2 -->
+    <div class="post-card">
+      <div class="post-header">
+        <div class="post-avatar-small"></div>
+        <div>
+          <div class="post-username">Alex Designer</div>
+        </div>
+      </div>
+      <div class="post-content">
+        <div class="post-text">
+          Just exploring the new color palette! <span style="color:var(--primary)">#DesignLife</span>
+        </div>
+        <div class="post-palette" style="background: linear-gradient(90deg, #ffafcc, #ffc8dd, #ffddaa);"></div>
+      </div>
+      <div class="post-actions">
+        <button><i class="far fa-heart"></i> Like</button>
+        <button><i class="far fa-comment"></i> Comment</button>
+        <button><i class="fas fa-share"></i> Share</button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Columna derecha -->
+  <aside class="right-column">
+
+    <div class="trending-box">
+      <div class="box-title">Trending Topics</div>
+      <div>
+        <span class="tag">#ColorTheory</span>
+        <span class="tag">#UIUX</span>
+        <span class="tag">#PaletteConnect</span>
+        <span class="tag">#CaleTheory</span>
+        <span class="tag">#StarTheory</span>
+        <span class="tag">#PaletteConnect</span>
+        <span class="tag">#B2DOFB</span>
+      </div>
+    </div>
+
+    <div class="suggested-box">
+      <div class="box-title">Suggested Friends</div>
+      <div class="user-suggestion">
+        <div class="user-pic-small"></div>
+        <div>Sara Colorist</div>
+        <button class="follow-btn">Follow</button>
+      </div>
+      <div class="user-suggestion">
+        <div class="user-pic-small"></div>
+        <div>Mateo UI</div>
+        <button class="follow-btn">Follow</button>
+      </div>
+      <div class="user-suggestion">
+        <div class="user-pic-small"></div>
+        <div>Luna Palettes</div>
+        <button class="follow-btn">Follow</button>
+      </div>
+    </div>
+
+  </aside>
+
+</div>
+
+<footer>
+  © 2024–2026 PaletteConnect. All rights reserved.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
